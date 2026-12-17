@@ -17,7 +17,7 @@ the construction, the security proof and the measurements.
 |----------------------------------|------------------:|------------:|
 | signature                        |           7,856 B |     5,875 B |
 | few-time part                    |           2,912 B |       931 B |
-| few-time signing, hash calls     |           172,019 |   180,617.8 |
+| few-time signing, hash calls     |           172,019 |     180,618 |
 | few-time verification, hash calls|               183 |         320 |
 | signing time                     |           98.3 ms |     99.6 ms |
 | verification time                |            125 us |      133 us |
