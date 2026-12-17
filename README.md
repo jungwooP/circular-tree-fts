@@ -13,12 +13,14 @@ many leaves of one layer share the trees of the next, each route into a tree get
 and a signature that arrives along another route gives away much less of the path. The paper has
 the construction, the security proof and the measurements.
 
-|                   | SLH-DSA-SHA2-128s | with CT-FTS | change |
-|-------------------|------------------:|------------:|-------:|
-| signature         |           7,856 B |     5,875 B | -25.2% |
-| few-time part     |           2,912 B |       931 B | -68.0% |
-| signing time      |           98.3 ms |     99.6 ms |  +1.3% |
-| verification time |          0.125 ms |    0.133 ms |  +6.5% |
+|                                  | SLH-DSA-SHA2-128s | with CT-FTS |
+|----------------------------------|------------------:|------------:|
+| signature                        |           7,856 B |     5,875 B |
+| few-time part                    |           2,912 B |       931 B |
+| few-time signing, hash calls     |           172,019 |   180,617.8 |
+| few-time verification, hash calls|               183 |         320 |
+| signing time                     |           98.3 ms |     99.6 ms |
+| verification time                |            125 us |      133 us |
 
 The CT-FTS signer rebuilds its trees with 144,265 calls and then searches for a counter, which
 takes 36,353 attempts on average, so its call count is an expected value. Times are medians on
