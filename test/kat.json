@@ -1,0 +1,86 @@
+{
+  "sk_seed": "000102030405060708090a0b0c0d0e0f",
+  "sk_prf": "101112131415161718191a1b1c1d1e1f",
+  "pk_seed": "202122232425262728292a2b2c2d2e2f",
+  "pk_root": "990ce6298792b128846a8e4a3a68954c",
+  "message": "616263",
+  "context": "",
+  "opt_rand": "PK.seed (deterministic variant)",
+  "schemes": {
+    "slh": {
+      "R": "39692ba3ad14cb15520ce8e396d4a1e0",
+      "I": 5919688551021077497,
+      "fts_root": "7e5ee41d72227dadbefdf3003b37497f",
+      "signature_bytes": 7856,
+      "signature_sha256": "2298d75c43b71cecf2477f10c7965c9be945e9b79b7edfa988b4ba71d4135bae"
+    },
+    "ct-l0": {
+      "R": "39692ba3ad14cb15520ce8e396d4a1e0",
+      "I": 2958350646251818613,
+      "fts_root": "e0514ded4ebfbbb398da1d657707d5c6",
+      "signature_bytes": 5875,
+      "signature_sha256": "1cac8908e294b9e99b89ba16b819fc6add0e8b865825e278d8b2c23d2cec0783",
+      "kappa": 51591,
+      "leaves": [
+        11,
+        10,
+        2,
+        14,
+        14,
+        4,
+        2,
+        19,
+        3,
+        22,
+        2
+      ],
+      "codes": [
+        44,
+        290,
+        78,
+        57,
+        255,
+        369,
+        31,
+        503,
+        146,
+        996,
+        93
+      ]
+    },
+    "ct-l1": {
+      "R": "39692ba3ad14cb15520ce8e396d4a1e0",
+      "I": 4085533383890223243,
+      "fts_root": "b333f407a376fd77aa1aa08e7c1b3ce6",
+      "signature_bytes": 5875,
+      "signature_sha256": "8cd50c5a46eb5c74d671505ba5eb50aedd6cec87cfb1ba0e0d5427dc269fc45b",
+      "kappa": 24638,
+      "leaves": [
+        15,
+        10,
+        14,
+        1,
+        15,
+        2,
+        6,
+        5,
+        14,
+        4,
+        1
+      ],
+      "codes": [
+        6,
+        204,
+        276,
+        293,
+        197,
+        37,
+        226,
+        285,
+        99,
+        1046,
+        318
+      ]
+    }
+  }
+}
