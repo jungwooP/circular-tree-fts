@@ -66,11 +66,6 @@ test/kat.sh      recomputes the test vector and compares
 test/openssl.sh  compares the baseline with OpenSSL
 ```
 
-## A warning
-
-This is a research prototype. It is not constant time, it does not wipe secrets, and nobody has
-audited it. Do not use it to protect anything.
-
 ## Paper
 
 Jungwoo Park, Hyunwoo Yoo and Duhyun Kwon.
